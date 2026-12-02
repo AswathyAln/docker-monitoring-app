@@ -24,5 +24,5 @@ Follow the steps below to get the project running on your local machine.
 
 1. **Clone the repository**:
    ```bash
-   git clone https://github.com/your-username/docker-monitoring-app.git
+   git clone https://github.com/AswathyAln/docker-monitoring-app.git
    cd docker-monitoring-app
